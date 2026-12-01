@@ -1,18 +1,21 @@
-
-
-<h1 align="center">Hi 👋, I'm Barira S</h1>
-<h3 align="center">I'm passionate about AI Engineer building AI agent workflows, backend APIs, and reporting pipelines. Currently focused on multi-step agent systems and workflow automation.</h3>
-
-- 🔭 I’m currently working on [AI Agents](https://github.com/bariras-stack/Python-for-AI.git)
-
-- 🌱 I’m currently learning **AI Agents,Automation and Multi-Agent Systems**
-
-- 📫 How to reach me **bbarira479@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/barira shakrani" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="barira shakrani" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+Barira ♡
+AboutProjectsSkillsContact
+Hi 👋 I’m
+Barira
+See my GitHub Say hello
+![Barira’s GitHub avatar](https://avatars.githubusercontent.com/u/287988866?v=4) ✨💖🎀
+About me
+A little glam, a lot of code
+I’m an AI engineer building AI agent workflows, backend APIs, and reporting pipelines. Right now I’m focused on multi-step agent systems and workflow automation, and I’m learning AI agents, automation, and multi-agent systems.
+🤖 AI Agents⚙️ Automation🧠 Multi-Agent Systems📊 Data Science
+Projects
+Fresh from my GitHub · tap a card to open the repo
+🕵️‍♀️ fraud-detection-pipeline Machine learning fraud detection pipeline with SMOTE, Random Forest, and Scikit-Learn. Jupyter Notebook 🧹 Employee-Data-Cleaning-Project Exploratory data analysis, data cleaning, statistical imputation, IQR outlier detection, feature engineering, and visualization. Jupyter Notebook 📈 EDAproject An exploratory data analysis project in a notebook. Jupyter Notebook 🐍 Python-for-AI A fork of MOwais20/Python-for-AI that I’m using as part of my AI agents learning. Fork · Learning
+Languages & tools
+My glittery toolbox
+Let’s connect
+Come on Barbie, let’s build something
+📫 bbarira479@gmail.com  
+  
+github.com/bariras-stack
+Made with 💖 and a lot of pink · © 2026 Barira S
